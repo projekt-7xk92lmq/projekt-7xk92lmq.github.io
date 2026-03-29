@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Kocham Cię Nikola</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #ffe6e6, #fff);
+      margin: 0;
+      padding: 40px;
+      text-align: center;
+      color: #333;
+    }
+    h1 {
+      color: #e60023;
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+    h2 {
+      margin-bottom: 30px;
+      font-weight: normal;
+      color: #555;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    li {
+      background: white;
+      margin: 8px 0;
+      padding: 12px 16px;
+      border-radius: 12px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Kocham cię Nikola</h1>
+  <h2>100 powodów dlaczego Cię kocham</h2>
+
+  <ul>
+    <li>1. Twój charakter</li>
+    <li>2. Twoje oczy</li>
+    <li>3. Kocham Twój śmiech</li>
+    <li>4. Za twoje serduszko</li>
+    <li>5. Jesteś troskliwa</li>
+    <li>6. Zawsze mnie wspierasz</li>
+    <li>7. Jestem przy tobie sobą</li>
+    <li>8. Twoje śliczne włosy</li>
+    <li>9. Uwielbiam Twój głos</li>
+    <li>10. Jesteś bardzo inteligentna</li>
+
+    <li>11. Masz świetne poczucie humoru</li>
+    <li>12. Kocham Twoją szczerość</li>
+    <li>13. Jesteś wyjątkowa</li>
+    <li>14. Uwielbiam z Tobą rozmawiać</li>
+    <li>15. Słodkie małe dłonie</li>
+    <li>16. Słodkie małe stupki</li>
+    <li>17. Zawsze mnie uszczęśliwiasz</li>
+    <li>18. Masz dobre serce</li>
+    <li>19. Zawsze potrafisz mnie rozbawić</li>
+    <li>20. Jesteś słodziutka</li>
+
+    <li>21. Kocham Twoją osobowość</li>
+    <li>22. Jesteś najpiękniejsza na świecie</li>
+    <li>23. Uwielbiam z tobą odpindalać</li>
+    <li>24. Z Tobą wszystko jest lepsze</li>
+    <li>25. Masz piękne oczy</li>
+    <li>26. Potrafisz mnie zrozumieć</li>
+    <li>27. Potrafisz słuchać</li>
+    <li>28. Masz śliczny uśmiech</li>
+    <li>29. Zawsze mnie wspierasz</li>
+    <li>30. Kocham to jaka jesteś na prawdę</li>
+
+    <li>31. Masz cudowny nosek</li>
+    <li>32. Jesteś śliczna</li>
+    <li>33. Uwielbiam spędzać z Tobą czas</li>
+    <li>34. Jesteś bardzo kochana</li>
+    <li>35. Masz piękną twarz</li>
+    <li>36. Kocham Twoje przytulanie</li>
+    <li>37. Jesteś moją motywacją do zmian</li>
+    <li>38. Masz piękną twarzy</li>
+    <li>39. Grasz ze mną w brawl stars</li>
+    <li>40. Jesteś niesamowita</li>
+
+    <li>41. Masz piękne usta</li>
+    <li>42. Kocham Twój styl</li>
+    <li>43. Czasem mnie drapiesz</li>
+    <li>44. Oglądasz ze mną anime</li>
+    <li>45. Wspólne gotowanko</li>
+    <li>46. Jesteś bardzo czuła</li>
+    <li>47. Masz śliczne nóżki</li>
+    <li>48. Kocham Twoją spontaniczność</li>
+    <li>49. Jesteś bardzo wyjątkowa</li>
+    <li>50. Uwielbiam Twoje spojrzenie</li>
+
+    <li>51. Masz piękną sylwetkę</li>
+    <li>52. Jesteś zawsze pozytywna</li>
+    <li>53. Za śmianie się z niczego</li>
+    <li>54. Masz piękne policzki</li>
+    <li>55. Jesteś bardzo opiekuńcza</li>
+    <li>56. Uwielbiam Twoją obecność</li>
+    <li>57. Masz piękny głos</li>
+    <li>58. Jesteś hot</li>
+    <li>59. Kocham Twoje reakcje</li>
+    <li>60. Masz piękne brwi</li>
+
+    <li>61. Jesteś bardzo naturalna</li>
+    <li>62. Uwielbiam Twoją delikatność</li>
+    <li>63. Masz ładne rzęsy</li>
+    <li>64. Kocham twoje małe uszka</li>
+    <li>65. Jesteś zawsze cieplutka</li>
+    <li>66. Uwielbiam twoje historie</li>
+    <li>67. Masz piękne cysie i pupke</li>
+    <li>68. Zmieniłaś mój cały świat</li>
+    <li>69. Kocham Twoją energię</li>
+    <li>70. Masz piękne dłonie</li>
+
+    <li>71. Jesteś bardzo lojalna</li>
+    <li>72. Uwielbiam Twój śmiech</li>
+    <li>73. Masz piękne paluszki</li>
+    <li>74. Kocham twoje humorki</li>
+    <li>75. Masz dobre serduszko</li>
+    <li>76. Uwielbiam nasze plotki</li>
+    <li>77. Masz śliczną cerę</li>
+    <li>78. Kocham z tobą jeść</li>
+    <li>79. Jesteś bardzo wyjątkowa</li>
+    <li>80. Uwielbiam twój wygląd bez makijażu</li>
+
+    <li>81. Uwielbiam twój wygląd z makijażem</li>
+    <li>82. Kocham twoje wady</li>
+    <li>83. Zmieniłaś moje życie na lepsze</li>
+    <li>84. Uwielbiam to jak do mnie mówisz</li>
+    <li>85. Masz słodkie łydki</li>
+    <li>86. Kocham to jak mnie traktujesz</li>
+    <li>87. Jesteś bardzo dobra dla mnie</li>
+    <li>88. Uwielbiam z tobą jezdzić</li>
+    <li>89. Kocham z tobą wychodzić</li>
+    <li>90. Kocham zwiedzać z tobą nowe miejsca</li>
+
+    <li>91. Jesteś moim szczęściem</li>
+    <li>92. Uwielbiam być blisko Ciebie</li>
+    <li>93. Masz piękne wszystko</li>
+    <li>94. Kocham Cię za to jaka jesteś</li>
+    <li>95. Jesteś idealna dla mnie</li>
+    <li>96. Uwielbiam każdą chwilę z Tobą</li>
+    <li>97. Jesteś moim światem</li>
+    <li>98. Kocham Cię bez powodu</li>
+    <li>99. Kocham Cię za wszystko</li>
+    <li>100. Po prostu Cię kocham ❤️</li>
+  </ul>
+
+</body>
+</html>
